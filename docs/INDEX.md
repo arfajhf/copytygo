@@ -17,6 +17,8 @@ CopyTyGo is a full-stack Go + TypeScript framework. These documents cover **Copy
 10. [Recommended code reading order](LEARNING_PATH.md): navigate framework packages.
 11. [Generated code style](GENERATED_CODE_STYLE.md): short file comments, readable scaffolds and safe marker conventions.
 
+12. [v5.1.0 development plan](V5_1_REALTIME_ASTRO_PLAN.md): native WebSocket, Pusher Channels adapter, Astro frontend preset and release gates.
+
 ## Development commands
 
 ```powershell
